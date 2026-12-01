@@ -5,15 +5,16 @@
 
 ---
 
-## 8.1 Výstupy z učení a metody hodnocení
+## 8.1 Hodnocení programátorských dovedností
 
-Umělá inteligence je schopná řešit běžné programovací úlohy, proto už jako důkaz naplnění vzdělávacích cílů nestačí pouze hotový kód. Kromě samotného psaní kódu je potřeba rozvíjet a ověřovat i následující schopnosti studentů:
+Umělá inteligence je schopná řešit běžné programovací úlohy, proto jako důkaz naplnění vzdělávacích cílů nestačí pouze hotový kód. Kromě samotného psaní kódu je potřeba rozvíjet a ověřovat i následující schopnosti studentů:
 
 - schopnost studenta rozumět a vysvětlit jak vlastní kód, tak kód vytvořený učitelem i kód vygenerovaný AI,
 - porozumění základním programovacím konceptům,
 - debugování kódu a jeho testování,
 - řešení problémů a návrh algoritmů,
-- AI gramotnost a odpovědné používání.
+
+Výstupy z učení jsou podrobněji rozapsány v [kapitole 1](../kapitola-01/index.md)*.
 
 Schopnost porozumění a vysvětlování kódu lze testovat (ústní) obhajobou kódu studenta. Student by měl být schopen obhájit svůj kód, vysvětlit, proč je jeho řešení funkční a být schopen kód dál upravit. Při ústní obhajobě student učiteli kód obhájí, poté učitel může studentovi dát úkol, který požaduje drobné změny v kódu, například úpravu cyklu nebo podmínek. Tyto změny by měl být student schopen v kódu udělat bez pomoci AI, alternativně lze pokládat studentovi otázky na změny ústně. Obhajoba kódu, který student sám vytvořil může být časově méně náročná, než obhajoba kódu, který student vidí poprvé. Vysvětlování cizího kódu je možné ověřovat ústně i písemně. Je potřeba studentovi poskytnout dostatečný čas na vlastní analýzu kódu.
 
@@ -25,9 +26,9 @@ Psaní kódu s použitím základních programovacích principů by studenti mě
 
 ## 8.2 Hodnocení práce s AI
 
-Kromě hodnocení výstupu z učení je vhodné hodnotit samotnou práci studentů s AI. Učitel může studentům zadat programovací úlohu a požádat studenty, aby kromě samotného kódu odevzdali i záznam promptů z konverzace s AI nebo krátký text, ve kterém studenti popíší, jak s AI komunikovali, jmenovitě důvody, proč návrhy od AI přijali nebo zamítli, co podle nich AI zvládla dobře a co špatně a jak ověřili funkčnost kódu. Taková reflexe umožňuje učiteli zjistit, s čím měli studenti při práci s AI největší problémy. Zároveň si studenti mohou reflektovat svoji práci a uvědomit si, co se jim dařilo a co potřebují zlepšit.
+Kromě hodnocení programátorských dovedností je vhodné hodnotit samotnou práci studentů s AI. Učitel může studentům zadat programovací úlohu a požádat studenty, aby kromě samotného kódu odevzdali i záznam promptů z konverzace s AI nebo krátký text, ve kterém studenti popíší, jak s AI komunikovali, jmenovitě důvody, proč návrhy od AI přijali nebo zamítli, co podle nich AI zvládla dobře a co špatně a jak ověřili funkčnost kódu. Taková reflexe umožňuje učiteli zjistit, s čím měli studenti při práci s AI největší problémy. Zároveň si studenti mohou reflektovat svoji práci a uvědomit si, co se jim dařilo a co potřebují zlepšit. Při vyžadování záznamů konverzace studentů s AI by měl učitel zohlednit soukromí studentů a předem je informovat. Pro studenty může být příjemnější pouze stručně popsat, jak s AI pracovali.
 
-Studenti si mohou během výuky vést i reflektivní deník práce s AI, ve kterém například jednou za hodinu popíší, jak se jim s AI pracovalo. Studenti tak mohou během celé výuky sledovat svůj proces učení a práci s AI. Reflektivní deník může učitel na konci výukového období využít jako podklad pro hodnocení. Deník by si studenti měli vést online formou, mohou do něj přímo dávat i záznamy konverzace s AI a nechat učiteli online přístup. Deník je vhodné začít používat teprve až se studenti lépe seznámí s programováním, prací s AI a budou schopni o AI výstupu určit, zda jim dobře pomohl. 
+Studenti si mohou během výuky vést i reflektivní deník práce s AI, ve kterém například jednou za hodinu popíší, jak se jim s AI pracovalo. Studenti tak mohou během celé výuky sledovat svůj proces učení a práci s AI. Reflektivní deník může učitel na konci výukového období využít jako podklad pro hodnocení. Deník by si studenti měli vést online formou, mohou do něj přímo dávat i záznamy konverzace s AI a nechat učiteli online přístup. Deník je vhodné začít používat teprve až se studenti lépe seznámí s programováním, prací s AI a budou schopni o AI výstupu určit, zda jim dobře pomohl.
 
 !!! tip "Důležité"
     Skutečnost, že studenti používají AI, by neměla být předmětem hodnocení. Důležité je, jak studenti AI používají a zda splnili požadované vzdělávací cíle.

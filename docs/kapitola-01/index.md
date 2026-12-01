@@ -17,7 +17,27 @@ Generativní AI je poměrně široký pojem zahrnující nástroje, které doká
 
 ---
 
-## 1.2 AI jako pomocník ve výuce programování
+## 1.2 Výstupy z učení v době AI
+
+Výuka s AI by měla rozvíjet programátorské dovednosti a algoritmické myšlení studentů. Dále je důležité odpovědné zacházení s AI. Studenti by měli být vedeni k následujícím výstupům z učení:
+
+**Programátorské dovednosti**
+- Analyzovat problém a navrhnout jeho řešení.
+- Implementovat navhžené řešení v určitém programovacím jazyce
+- Využívat základní programovací koncepty při řešení problémů.
+- Vysvětlit princip fungování vlastního kódu i kódu vytvořeného jiným člocěkem nebo umělou inteligencí.
+- Otestovat kód, identifikovat chyby a opravit je.
+
+**AI gramotnst**
+- Formuluvat požadavky na generativní AI tak, aby její výstupy odpovídaly určitému úkolu a potřebám studenta.
+- Využívat AI k získání nápovědy, zpětné vazby nebo k dovysvětlení problematiky.
+- Kriticky posuzovat AI výstupy a ověřovat jejich správnost.
+- Dokázat rozhodnout kdy je AI na pomoc vhodná a kdy je vhodnější postupovat samostatně.
+- Používat AI způsobem podporující vlastní učení a přemýšlení studenta.
+
+Vhodné způsoby ověřování znalostí studentů jsou popsány v [kapitole 8](../kapitola-08/index.md).
+
+## 1.3 AI jako pomocník ve výuce programování
 
 Použití umělé inteligence při výuce programování může mít pozitivní dopady na učení studentů. Mezi výhody použití AI ve výuce patří individuální dostupnost studentovi, AI dokáže studentovi dát rychlou zpětnou vazbu. Studenti tedy nemusí čekat na učitele, až bude mít čas se jim individuálně věnovat. Student se dále může ptát umělé inteligence na otázky, které by se bál zeptat vyučujícího ve třídě nahlas. AI může reagovat na informace o znalostech, potřebách a tempu konkrétního studenta a přizpůsobovat tomu poskytovanou zpětnou vazbu. AI lze nastavit tak, že nedá odpověď na problém, ale navádí studenta, aby problém řešil a asistuje mu. Ptá se studenta, jaký je vhodný další krok k řešení. Dokáže odpovědět na otázku „K čemu mi to bude?“. Student se může AI zeptat nejen „Jak to napsat?“, ale také „Proč se to učím?“ nebo „Jak se to používá v praxi?“ 
 
@@ -46,8 +66,8 @@ Užitečnost AI závisí především na dovednostech studentů v komunikaci s A
 ## Shrnutí kapitoly
 
 !!! success "Klíčové poznatky"
-    - AI může podporovat učení programování, přínos však závisí na způsobu jejího využití.
-    - AI lze použít k navádění studenta namísto okamžitého poskytování řešení.
+    - AI může podporovat učení programování, přínos však závisí na způsobu jejího využití. Zejména by AI neměla ihned poskytovat řešením, ale navádět studenta.
+    - Mezi výstupy z učení patří nejen programovací dovednosti, ale i AI gramotnost.
     - Pro správné použití je nutné umět efektivně komunikovat s AI a kriticky hodnotit její výstupy.
 
 ---

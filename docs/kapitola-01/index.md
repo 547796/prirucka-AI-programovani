@@ -22,6 +22,7 @@ Generativní AI je poměrně široký pojem zahrnující nástroje, které doká
 Výuka s AI by měla rozvíjet programátorské dovednosti a algoritmické myšlení studentů. Dále je důležité odpovědné zacházení s AI. Studenti by měli být vedeni k následujícím výstupům z učení:
 
 **Programátorské dovednosti**
+
 - Analyzovat problém a navrhnout jeho řešení.
 - Implementovat navhžené řešení v určitém programovacím jazyce
 - Využívat základní programovací koncepty při řešení problémů.
@@ -29,6 +30,7 @@ Výuka s AI by měla rozvíjet programátorské dovednosti a algoritmické myšl
 - Otestovat kód, identifikovat chyby a opravit je.
 
 **AI gramotnst**
+
 - Formuluvat požadavky na generativní AI tak, aby její výstupy odpovídaly určitému úkolu a potřebám studenta.
 - Využívat AI k získání nápovědy, zpětné vazby nebo k dovysvětlení problematiky.
 - Kriticky posuzovat AI výstupy a ověřovat jejich správnost.

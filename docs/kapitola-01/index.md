@@ -45,7 +45,7 @@ Použití umělé inteligence při výuce programování může mít pozitivní 
 
 V oblasti výuky programování dokáže správné použití AI chatbotů pomoci studentům podrobně vysvětlit kód krok po kroku nebo aktivně vést studenta při řešení problému vhodnými otázkami. Využití AI rovněž může pomoci k rozvoji algoritmického a kritického myšlení, schopnosti řešení problémů a posilování motivace k učení. Programování s umělou inteligencí umožní zároveň studentům získat zkušenosti s nástroji, které mohou potkat v budoucí profesi. Dále AI dokáže studentům i vyučujícím u některých činností šetřit čas, je však důležité ji používat tak, aby nezhoršila aktivní učení studenta. Vysvětlením syntaxe a generováním vzorových programů může učiteli umožnit věnovat více času rozvoji programátorského myšlení, které se tolik cení.
 
-Užitečnost AI závisí především na dovednostech studentů v komunikaci s AI. Je nezbytně nutné naučit studenty **pedagogickému promptování**, u kterého je potřeba i kriticky zhodnotit AI výstup a ověřit jeho správnost. Tomu se věnuje [následující kapitola](../kapitola-02/index.md). Pokud AI poskytne studentům řešení hned, bez prostoru pro vlastní přemýšlení, omezí tím proces učení.
+Užitečnost AI závisí i na dovednostech studentů v komunikaci s ní. Je nutné naučit studenty **pedagogickému promptování**, u kterého je potřeba i kriticky zhodnotit AI výstup a ověřit jeho správnost. Tomu se věnuje [následující kapitola](../kapitola-02/index.md). Pokud AI poskytne studentům řešení hned, bez prostoru pro vlastní přemýšlení, omezí tím proces učení.
 
  
 !!! warning "Pozor"

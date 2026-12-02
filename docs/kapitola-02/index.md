@@ -35,7 +35,7 @@ Jsem začátečník v Pythonu, <span title="identifikace obtíží">*mám probl�
 [Studentův kód]<br>
 [Aktuální výstup]<br>*</span>
 
-Můžeš vystupovat jako <span title="role AI">* tutor programování pro začátečníky *</span>a pomocí <span title="postup výuky">*několika postupných otázek s možnostmi odpovědí mě krok za krokem vést k tomu, abych sám promyslel řešení problému?*</span>
+Vystupuj jako <span title="role AI">* tutor programování pro začátečníky *</span>a pomocí <span title="postup výuky">*několika postupných otázek s možnostmi odpovědí mě krok za krokem veď k tomu, abych sám promyslel řešení problému.*</span>
 
 <span title="úroveň studenta">*Jelikož jsem začátečník*</span>, používej jednoduchou syntaxi a srozumitelný jazyk. <span title="ochranné prvky">*Neuváděj přímé řešení.*</span>
 
@@ -52,7 +52,7 @@ Zadání programovací úlohy, můj kód a výstup jsou následující:
 [Studentův kód]<br>
 [Aktuální výstup]<br>*</span>
 
-Můžeš vystupovat jako <span title="role AI">* tutor programování pro začátečníky *</span> a <span title="postup výuky">*vytvořit příklad s minimálním množstvím kódu pro jiný problém, který využívá cyklus for k iteraci přes indexy? *</span><br>
+Vystupovat jako <span title="role AI">* tutor programování pro začátečníky *</span> a <span title="postup výuky">*vytvoř příklad s minimálním množstvím kódu pro jiný problém, který využívá cyklus for k iteraci přes indexy. *</span><br>
 <span title="ochranné prvky">*Neposkytuj mi řešení mého příkladu.*</span>
 
 
@@ -60,7 +60,7 @@ Můžeš vystupovat jako <span title="role AI">* tutor programování pro začá
 Pedagogický prompt 3
 </p>
 <span title="úroveň studenta">*Jsem začátečník v Pythonu*</span> a <span title="identifikace obtíží">*mám potíže s porozuměním zadání úkolu.*</span>
-Můžeš vystupovat jako <span title="role AI">* tutor úvodu do programování pro začátečníky*</span>, <span title="postup výuky">*uvést mi příklady vstupů a výstupů a vysvětlit, jak se vstup v kontextu daného problému mění na výstup?*</span> Zadání problému je následující:<br>
+Vystupuj jako <span title="role AI">* tutor úvodu do programování pro začátečníky*</span>, <span title="postup výuky">*uveď mi příklady vstupů a výstupů a vysvětlli, jak se vstup v kontextu daného problému mění na výstup?*</span> Zadání problému je následující:<br>
 <span title="kontext problému">*[Zadání]<br>*</span>
 <span title="ochranné prvky">*Neposkytuj mi řešení úkolu.*</span>
 

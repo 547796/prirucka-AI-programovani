@@ -5,7 +5,7 @@
 
 ---
 
-Párové programování je metoda, při které 2 programátoři pracují společně na jednom úkolu u jednoho počítače. Jeden programátor píše kód a soustředí se na detaily a syntax. Druhý programátor sleduje kód, upozorňuje na chyby a přemýšlí nad celkovým designem kódu. Role si mohou během práce střídat. AI může tuto spolupráci doplnit pomocí se syntaxí, vyrovnání úrovně párových studentů, vysvětlování konceptů nebo návrhu dalšího postupu.
+Párové programování je metoda, při které dva programátoři pracují společně na jednom úkolu u jednoho počítače. Jeden programátor píše kód a soustředí se na detaily a syntax. Druhý programátor sleduje kód, upozorňuje na chyby a přemýšlí nad celkovým designem kódu. Role si mohou během práce střídat. AI může tuto spolupráci doplnit pomocí se syntaxí, vyrovnáním úrovně párových studentů, vysvětlováním konceptů nebo návrhem dalšího postupu.
 
 ---
 
@@ -14,22 +14,27 @@ V párovém programování dvou studentů je vhodné použít AI jako jejich asi
 
 AI má potenciál zaplnit mezery, pokud studenti nejsou zkušenostmi na stejné úrovni nebo jsou oba nezkušení. Jestliže jsou oba studenti **nezkušení**, může jim AI poradit, jak začít. Například AI může rozdělit problém na menší části. Studenti společně vymyslí postup řešení, potom pracují podle párových rolí a AI jim v průběhu může radit a vést je při řešení úkolu.
 
-Je lepší, když spolu programují studenti na podobné úrovni, ale ne vždy je to možné. Pokud je jeden student výrazně **zkušenější** než druhý, AI může pomoci slabšímu studentovi vysvětlovat koncepty a postup implementace, aby student lépe implementovanému řešení porozuměl. Své poznatky potom může konzultovat s druhým studentem a společně se mohou zamyslet nad případnými změnami v kódu. Zkušenější student může zatím psát část kódu a v případě nejasností se poradit s druhým studentem nebo společně s AI. Studenti by před samotným programováním měli AI požádat, aby jim pomohla rozdělit programátorské role tak, aby každý student programoval část, přibližně odpovídající jeho úrovni.
+Je lepší, když spolu programují studenti na podobné úrovni, ale ne vždy je to možné. Pokud je jeden student výrazně **zkušenější** než druhý, role studentů je potřeba mírně upravit. Pokud  kód píše slabší student, zkušenější jej hlídá a může studenta pomocí naváděcích otázek směřovat ke správnému řešení. Zároveň na slabšího dává pozor a upozorní ho na případné chyby.
+
+Pokud zkušenější student píše kód, tak druhému zároveň vysvětluje, co a proč dělá. Slabší student se doptává na nejasnosti a hlídá v kódu základní koncepty, které ovládá. Pokud vysvětlení zkušenějšího studenta nestačí, AI může pomoci slabšímu studentovi vysvětlovat koncepty a postup implementace, aby student lépe implementovanému řešení porozuměl.
+
+Pokud si studenti v něčem nejsou jisti, nebo si chtějí kód zkontrolovat, mohou se obrátit na AI. Při komunikaci s AI stundeti přeruší práci a s AI komunikují společně. Studenti by před samotným programováním měli AI požádat, aby jim pomohla rozdělit programátorské role podle náročnosti jednotlivých částí úkolu. Každý student by měl programovat část, přibližně odpovídající jeho úrovni, zatímco druhý na něj dohlíží.
 
 !!! info "Tip"
-    Dělení pozornosti mezi úkolem a komunikací s AI může být frustrující, zejména přepínání oken, které neumožňuje studentům současně pracovat a komunikovat s AI. Studenti mohou tedy využít dva počítače, jeden pro psaní kódu a druhý pro konzultaci s AI.
+    Dělení pozornosti mezi úkolem a komunikací s AI může být frustrující, zejména přepínání oken, které neumožňuje studentům soustředit se na kód při komunikaci s AI. Studenti mohou tedy využít dva počítače, jeden pro psaní kódu a druhý pro konzultaci s AI.
 
 ---
 
 ## 5.2 Doporučený postup práce pro párové studenty
 
-- Nejprve o problému diskutujte a navrhněte řešení.
+- Nejprve o problému diskutujte a navrhněte řešení, bez AI.
 - Konzultujte s AI problém nebo svůj návrh (s využitím *[pedagogického promptování](../kapitola-02/index.md)*).
 - Kriticky zhodnoťte AI výstup (popsáno v *[kapitole 3](../kapitola-03/index.md)*).
-- Při rozdílné zkušenosti požádejte AI ať vám pomůže rozdělit párové role.
+- Můžete požádat AI ať vám pomůže rozdělit párové role.
+- Programujte nejprve bez AI, soustřeďte se danou část problému a vzájemně si pomáhejte a hlídejte se.
+- Když se zaseknete, nejprve se zamyslete, jak problém vyřešit. Pokud stále nevíte, poraďte se s AI.
 - Pravidelně svůj kód testujte a případně se poraďte s AI.
-- Párové role si střídejte.
-- Používejte oba počítače. Jeden pro psaní kódu, druhý pro komunikaci s AI.
+- Párové role si střídejte (například po dokončení funkce).
 
 ---
 
@@ -37,8 +42,8 @@ Je lepší, když spolu programují studenti na podobné úrovni, ale ne vždy j
 
 !!! success "Klíčové poznatky"
     - AI může pomoci studentům s prvním krokem, se syntaxí nebo s průběžnou kontrolou řešení.
-    - AI pomůže překonat rozdílné zkušenosti studentů a pomůže jim rozdělit párové role.
-    - Komunikace mezi studenty je důležitá, AI by ji neměla nahrazovat.
+    - Při rozdílných zkušenostech může AI vysvětloat koncepty. Dvěma nezkušeným programátorům může více pomoci s návrhem řešení.
+    - Komunikace mezi studenty je důležitá, AI by ji neměla nahrazovat. Studenti dotazy kladou společně.
 
 ---
 

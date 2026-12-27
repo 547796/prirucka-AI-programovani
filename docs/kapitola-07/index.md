@@ -20,5 +20,5 @@ Aktivity slouží pro učitele jako praktická inspirace zapojení AI do výuky.
 
 *[Přejít na první aktivitu: Promptování →](prompt-writing.md)*
 
-*[← Předchozí kapitola: AI jako nástroj pro přípravu učitele](../kapitola-05/index.md)*<br>
-*[Další kapitola: Hodnocení studentů →](../kapitola-07/index.md)*
+*[← Předchozí kapitola: AI jako nástroj pro přípravu učitele](../kapitola-06/index.md)*<br>
+*[Další kapitola: Hodnocení studentů →](../kapitola-08/index.md)*

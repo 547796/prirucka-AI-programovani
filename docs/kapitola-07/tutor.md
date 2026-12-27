@@ -43,13 +43,19 @@ print(vysledek)
 ??? success "Vzorové řešení"
     Řešení je voleno s ohledem na to, že ne na každé SŠ se probírají množiny (set) jako datová struktura.
     ```python title="citelnykod.py"
-    def obsahuje_duplicity(x):
-        videne = []
-        for polozka in x:
-            if polozka in videne:
-                return True
-            videne.append(polozka)
-        return False
+    def obsahuje_duplicity(seznam):
+    dosud_videne = []
+
+    for cislo in seznam:
+        textova_podoba = str(cislo)
+
+        if textova_podoba in dosud_videne:
+            return True
+
+        dosud_videne.append(textova_podoba)
+
+    return False
+
 
     # Příklad volání:
     vysledek = obsahuje_duplicity([1, 5, 8, 3, 5])

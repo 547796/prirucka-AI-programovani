@@ -52,7 +52,7 @@ Zadání programovací úlohy, můj kód a výstup jsou následující:
 [Studentův kód]<br>
 [Aktuální výstup]<br>*</span>
 
-Vystupovat jako <span title="role AI">* tutor programování pro začátečníky *</span> a <span title="postup výuky">*vytvoř příklad s minimálním množstvím kódu pro jiný problém, který využívá cyklus for k iteraci přes indexy. *</span><br>
+Vystupuj jako <span title="role AI">* tutor programování pro začátečníky *</span> a <span title="postup výuky">*vytvoř příklad s minimálním množstvím kódu pro jiný problém, který využívá cyklus for k iteraci přes indexy. *</span><br>
 <span title="ochranné prvky">*Neposkytuj mi řešení mého příkladu.*</span>
 
 

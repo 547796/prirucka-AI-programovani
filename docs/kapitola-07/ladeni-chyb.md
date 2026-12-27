@@ -50,13 +50,13 @@ Očekávaný výstup je [3, 7, 9, 11, 12].
 
         n = len(mylist)
         for i in range(n-1):
-        swapped = False # přesunuto do cyklu
-        for j in range(n-i-1):
-            if mylist[j] > mylist[j+1]: # i nahrazeno za j+1
-            mylist[j], mylist[j+1] = mylist[j+1], mylist[j] # i nahrazeno za j+1
-            swapped = True
-        if not swapped: # přidána negace
-            break
+            swapped = False
+            for j in range(n-i-1):
+                if mylist[j] > mylist[j+1]:
+                    mylist[j], mylist[j+1] = mylist[j+1], mylist[j]
+                    swapped = True
+            if not swapped:
+                break
 
         print(mylist)
     ```

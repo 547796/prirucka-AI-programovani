@@ -14,7 +14,7 @@ Umělá inteligence je schopná řešit běžné programovací úlohy, proto jak
 - debugování kódu a jeho testování,
 - řešení problémů a návrh algoritmů,
 
-Výstupy z učení jsou podrobněji rozapsány v [kapitole 1](../kapitola-01/index.md)*.
+Výstupy z učení jsou podrobněji rozapsány v [kapitole 1](../kapitola-01/index.md).
 
 Schopnost porozumění a vysvětlování kódu lze testovat (ústní) obhajobou kódu studenta. Student by měl být schopen obhájit svůj kód, vysvětlit, proč je jeho řešení funkční a být schopen kód dál upravit. Při ústní obhajobě student učiteli kód obhájí, poté učitel může studentovi dát úkol, který požaduje drobné změny v kódu, například úpravu cyklu nebo podmínek. Tyto změny by měl být student schopen v kódu udělat bez pomoci AI, alternativně lze pokládat studentovi otázky na změny ústně. Obhajoba kódu, který student sám vytvořil může být časově méně náročná, než obhajoba kódu, který student vidí poprvé. Vysvětlování cizího kódu je možné ověřovat ústně i písemně. Je potřeba studentovi poskytnout dostatečný čas na vlastní analýzu kódu.
 

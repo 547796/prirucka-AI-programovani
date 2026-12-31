@@ -10,7 +10,7 @@ AI lze vhodně zapojit do výuky nejen jako generátor kódu. Se správným prom
 ---
 
 ## 3.1 Vysvětlování kódu
-Pokud si studenti neví rady s různými částmi kódu, nebo mají různé příklady, je pro učitele náročné věnovat se každému. S tímto problémem učiteli pomůže AI tutor, který dokáže interagovat se studenty individuálně. Pomocí [pedagogického promptu](../kapitola-02/index.md) AI tutor může studentům pomáhat pochopit kód následovně:
+Pokud si studenti neví rady s různými částmi kódu, nebo mají různé příklady, je pro učitele náročné věnovat se každému. S tímto problémem učiteli pomůže AI tutor, který dokáže interagovat se studenty individuálně. Pomocí *[pedagogického promptu](../kapitola-02/index.md)* AI tutor může studentům pomáhat pochopit kód následovně:
 
 Student poskytne AI kód nebo jeho část, které nerozumí. AI dostane specifické instrukce, jak má studentovi pomoci. Pokud se jedná o kratší kód, AI jej může studentovi vysvětlit řádek po řádku. V případě komplexnějšího kódu je vhodné AI říci, aby nevysvětlovala celý kód naráz, ale po logických částech. AI v jedné odpovědi může vysvětlit jen jednu funkci, rekurzi nebo cyklus.
 

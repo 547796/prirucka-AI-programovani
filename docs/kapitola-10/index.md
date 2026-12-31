@@ -6,6 +6,12 @@ Zde najdete orientační přehled zdrojů, ze kterých příručka vychází. Po
 
 - Fan, G., Liu, D., Zhang, R., & Pan, L. (2025). The impact of AI-assisted pair programming on student motivation, programming anxiety, collaborative learning, and programming performance: A comparative study with traditional pair programming and individual approaches. International Journal of STEM Education, 12(1), 16. https://doi.org/10.1186/s40594-025-00537-3
 
+- Gordon, S., Denny, P., Keuning, H., Kiesler, N., Kumar, A. N., Kumar, V., Leinonen, J., & Prather, J. (b.r.). ACM Task Force on Generative AI and Programming Assessment.
+
+- Chung, C.-J. (2026). Ensuring Computer Science Learning in the AI Era: Open Generative AI Policies and Assignment-Driven Written Quizzes (arXiv:2601.17024). arXiv. https://doi.org/10.48550/arXiv.2601.17024
+
+- Khan, Sal. How AI Could Save (Not Destroy) Education. Online. In: YouTube. 2023. https://youtu.be/hJP5GqnTrNo.
+
 - Kohen-Vacs, D., Usher, M., & Jansen, M. (2025). Integrating Generative AI into Programming Education: Student Perceptions and the Challenge of Correcting AI Errors. International Journal of Artificial Intelligence in Education, 35(5), 3166–3184. https://doi.org/10.1007/s40593-025-00496-4
 
 - Lau, S., & Guo, P. (2023). From „Ban It Till We Understand It“ to „Resistance is Futile“: How University Programming Instructors Plan to Adapt as More Students Use AI Code Generation and Explanation Tools such as ChatGPT and GitHub Copilot. Proceedings of the 2023 ACM Conference on International Computing Education Research V.1, 106–121. https://doi.org/10.1145/3568813.3600138
@@ -31,12 +37,6 @@ Zde najdete orientační přehled zdrojů, ze kterých příručka vychází. Po
 - Yilmaz, R., & Karaoglan Yilmaz, F. G. (2023). The effect of generative artificial intelligence (AI)-based tool use on students’ computational thinking skills, programming self-efficacy and motivation. Computers and Education: Artificial Intelligence, 4, 100147. https://doi.org/10.1016/j.caeai.2023.100147
 
 - Zamfirescu-Pereira, J. D., Qi, L., Hartmann, B., DeNero, J., & Norouzi, N. (2025). 61A Bot Report: AI Assistants in CS1 Save Students Homework Time and Reduce Demands on Staff. (Now What?). Proceedings of the 56th ACM Technical Symposium on Computer Science Education V. 1, 1309–1315. https://doi.org/10.1145/3641554.3701864
-
-- Khan, Sal. How AI Could Save (Not Destroy) Education. Online. In: YouTube. 2023. https://youtu.be/hJP5GqnTrNo.
-
-- Gordon, S., Denny, P., Keuning, H., Kiesler, N., Kumar, A. N., Kumar, V., Leinonen, J., & Prather, J. (b.r.). ACM Task Force on Generative AI and Programming Assessment.
-
-- Chung, C.-J. (2026). Ensuring Computer Science Learning in the AI Era: Open Generative AI Policies and Assignment-Driven Written Quizzes (arXiv:2601.17024). arXiv. https://doi.org/10.48550/arXiv.2601.17024
 
 ---
 

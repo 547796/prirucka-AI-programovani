@@ -37,7 +37,7 @@ Výuka s AI by měla rozvíjet programátorské dovednosti a algoritmické myšl
 - Dokázat rozhodnout kdy je AI na pomoc vhodná a kdy je vhodnější postupovat samostatně.
 - Používat AI způsobem podporující vlastní učení a přemýšlení studenta.
 
-Vhodné způsoby ověřování znalostí studentů jsou popsány v [kapitole 8](../kapitola-08/index.md).
+Vhodné způsoby ověřování znalostí studentů jsou popsány v *[kapitole 8](../kapitola-08/index.md)*.
 
 ## 1.3 AI jako pomocník ve výuce programování
 
@@ -45,7 +45,7 @@ Použití umělé inteligence při výuce programování může mít pozitivní 
 
 V oblasti výuky programování dokáže správné použití AI chatbotů pomoci studentům podrobně vysvětlit kód krok po kroku nebo aktivně vést studenta při řešení problému vhodnými otázkami. Využití AI rovněž může pomoci k rozvoji algoritmického a kritického myšlení, schopnosti řešení problémů a posilování motivace k učení. Programování s umělou inteligencí umožní zároveň studentům získat zkušenosti s nástroji, které mohou potkat v budoucí profesi. Dále AI dokáže studentům i vyučujícím u některých činností šetřit čas, je však důležité ji používat tak, aby nezhoršila aktivní učení studenta. Vysvětlením syntaxe a generováním vzorových programů může učiteli umožnit věnovat více času rozvoji programátorského myšlení, které se tolik cení.
 
-Užitečnost AI závisí i na dovednostech studentů v komunikaci s ní. Je nutné naučit studenty **pedagogickému promptování**, u kterého je potřeba i kriticky zhodnotit AI výstup a ověřit jeho správnost. Tomu se věnuje [následující kapitola](../kapitola-02/index.md). Pokud AI poskytne studentům řešení hned, bez prostoru pro vlastní přemýšlení, omezí tím proces učení.
+Užitečnost AI závisí i na dovednostech studentů v komunikaci s ní. Je vhodné naučit studenty **pedagogickému promptování**, u kterého je potřeba i kriticky zhodnotit AI výstup a ověřit jeho správnost. Tomu se věnuje *[následující kapitola](../kapitola-02/index.md)*. Pokud AI poskytne studentům řešení hned, bez prostoru pro vlastní přemýšlení, omezí tím proces učení.
 
  
 !!! warning "Pozor"

@@ -44,17 +44,17 @@ print(vysledek)
     Řešení je voleno s ohledem na to, že ne na každé SŠ se probírají množiny (set) jako datová struktura.
     ```python title="citelnykod.py"
     def obsahuje_duplicity(seznam):
-    dosud_videne = []
+        dosud_videne = []
 
-    for cislo in seznam:
-        textova_podoba = str(cislo)
+        for cislo in seznam:
+            textova_podoba = str(cislo)
 
-        if textova_podoba in dosud_videne:
-            return True
+            if textova_podoba in dosud_videne:
+                return True
 
-        dosud_videne.append(textova_podoba)
+            dosud_videne.append(textova_podoba)
 
-    return False
+        return False
 
 
     # Příklad volání:

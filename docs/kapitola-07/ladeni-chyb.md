@@ -46,22 +46,22 @@ Očekávaný výstup je [3, 7, 9, 11, 12].
 ??? success "Vzorové řešení"
     Proměná swapped patří do vnějšího cyklu; v podmínce má být i nahrazeno za j+1; poslední podmínku je potřeba znegovat.
     ```python title="bubblesort.py"
-        mylist = [7, 3, 9, 12, 11]
+    mylist = [7, 3, 9, 12, 11]
 
-        n = len(mylist)
-        for i in range(n-1):
-            swapped = False
-            for j in range(n-i-1):
-                if mylist[j] > mylist[j+1]:
-                    mylist[j], mylist[j+1] = mylist[j+1], mylist[j]
-                    swapped = True
-            if not swapped:
-                break
+    n = len(mylist)
+    for i in range(n-1):
+        swapped = False
+        for j in range(n-i-1):
+            if mylist[j] > mylist[j+1]:
+                mylist[j], mylist[j+1] = mylist[j+1], mylist[j]
+                swapped = True
+        if not swapped:
+            break
 
-        print(mylist)
+    print(mylist)
     ```
 
-Kód vychází z příkladu na stránce [W3Schools](https://www.w3schools.com/python/python_dsa_bubblesort.asp).
+Kód vychází z příkladu na stránce *[W3Schools](https://www.w3schools.com/python/python_dsa_bubblesort.asp)*.
 
 ---
 

@@ -4,7 +4,7 @@
 
 ---
 
-Generativní umělá inteligence mění způsob, jakým studenti přistupují k programovacím úlohám a tím přináší nové možnosti pro výuku programování. Umělá inteligence (AI) studentům může pomáhat s učením, například prostřednictvím vysvětlování kódu, hledání a pochopení chyb nebo posílení jejich motivaci k učení. Zároveň ale existuje riziko, že studenti pouze převezmou hotovou úlohu, kterou za ně AI vyřeší. Tato příručka nabízí učitelům konkrétní postupy a příklady, jak generativní AI smysluplně integrovat do výuky programování na střední škole.
+Generativní umělá inteligence mění způsob, jakým studenti přistupují k programovacím úlohám, a tím přináší nové možnosti pro výuku programování. Umělá inteligence (AI) studentům může pomáhat s učením, například prostřednictvím vysvětlování kódu, hledání a pochopení chyb nebo posílení jejich motivace k učení. Zároveň ale existuje riziko, že studenti pouze převezmou hotovou úlohu, kterou za ně AI vyřeší. Tato příručka nabízí učitelům konkrétní postupy a příklady, jak generativní AI smysluplně integrovat do výuky programování na střední škole.
 
 Příručka předpokládá, že všichni studenti mají přístup k nějakému nástroji generativní umělé inteligence.
 
@@ -19,7 +19,7 @@ Tato příručka je primárně určena učitelům, kteří:
 - hledají **efektivní a praktické** způsoby, jak AI integrovat do výuky
 - hledají způsoby, jak AI využít tak, aby nepřebírala přemýšlení a řešení problémů za studenty
 
-Ačkoliv je příručka primárně zaměřena pro středoškolské učitele, některá doporučení a aktivity však lze využít také při výuce programování na vysokých školách nebo přímo studenty.
+Ačkoliv je příručka určena přeevším středoškolským učitelům, některá doporučení a aktivity lze využít také při výuce programování na vysokých školách nebo po nich mohou sáhnout přímo studenti.
 
 ---
 
@@ -43,4 +43,5 @@ Ačkoliv je příručka primárně zaměřena pro středoškolské učitele, ně
 ## Autor
 
 > **Michal Černý**, student oborů Matematika se zaměřením na vzdělávání (Přírodovědecká fakulta) a Informatika ve vzdělávání (Fakulta informatiky) na Masarykově univerzitě.
+
 *Příručka vznikla jako součást bakalářské práce. Poslední aktualizace: 2026.*

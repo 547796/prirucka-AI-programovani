@@ -1,34 +1,34 @@
 # Aktivita: Párové programování s AI
 
-**Časový odhad:** 35-45 minut
+**Časový odhad:** 35–45 minut
 
 ---
 
 ## Cíl aktivity
-Cílem je praktické vyzkoušení párového programování s AI asistentem. Studenti v párech navrhnou a vytvoří program, rozdělí si práci a budou průběžně svůj postup konzultovat s AI. Aktivita předpokládá, že jste žáky seznámili s *[pedagogickým promptováním](../kapitola-02/index.md)*. Aktivita je vhodná rovněž jako procvičení práce se seznamy. Žáci dále musí umět pracovat s podmínkami a cykly.
+Cílem je praktické vyzkoušení párového programování s AI asistentem. Studenti v párech navrhnou a vytvoří program, rozdělí si práci a budou průběžně svůj postup konzultovat s AI. Aktivita předpokládá, že jste žáky seznámili s *[pedagogickým promptováním](../kapitola-02/index.md)*. Hodí se rovněž jako procvičení práce se seznamy. Žáci dále musí umět pracovat s podmínkami a cykly.
 
 ---
 
 ## Zadání
-Vytvořte program, který vyhodnotí výsledek testu. Na vstupu dostane neprázdný seznam bodů z testu jednotlivých studentů. Seznam obsahuje celá čísla v rozsahu 0–100, nebo znak "N", pokud nějaký student test nepsal. Můžete předpokládat, že alespoň jeden student test vždy psal.<br>
-Příklad vstupu: [45, 78, 50, 91, 38, 67, "N", 21];<br>
+Vytvořte program, který vyhodnotí výsledek testu. Na vstupu dostane neprázdný seznam bodů z testu jednotlivých studentů. Seznam obsahuje celá čísla v rozsahu 0–100 nebo znak "N", pokud nějaký student test nepsal. Můžete předpokládat, že alespoň jeden student test vždy psal.<br>
+Příklad vstupu: [45, 78, 50, 91, 38, 67, "N", 21]<br>
 
 Program musí umět vypočítat a vypsat:
 
-- průměr všech získaných bodů (studenti, kteří test nepsali se nepočítají)
+- průměr všech získaných bodů (studenti, kteří test nepsali, se nepočítají)
 - nejvyšší a nejnižší dosažený počet bodů
-- počet jedniček z testu (90-100 bodů)
-- počet neúspěšných studentů (0-44 bodů)
+- počet jedniček z testu (90–100 bodů)
+- počet neúspěšných studentů (0–44 bodů)
 - počet studentů, kteří test nepsali
 
-Pokud je na vstupním seznamu číslo mimo požadovaný interval, program vypíše chybovou hlášku a skončí neúspěšně.
+Pokud je ve vstupním seznamu číslo mimo požadovaný interval, program vypíše chybovou hlášku a skončí neúspěšně.
 
 Postupujte podle následujících instrukcí:
 
 1. Společně navrhněte řešení a rozdělte program do funkcí (bez AI).
 2. Zkonzultujte svůj návrh s AI. Požádejte o zpětnou vazbu nebo radu. Zakažte AI vypsat hotové řešení.
 3. Rozdělte si párové role a domluvte se, kdy si je vystřídáte. Můžete požádat AI o pomoc.
-4. Programujte. Jeden student píše kód, druhý na něj dohlíží a radí mu. Můžete se radit s AI, pokud se zaseknete, nebo máte problém se syntaxí.
+4. Programujte. Jeden student píše kód, druhý na něj dohlíží a radí mu. Můžete se radit s AI, pokud se zaseknete nebo máte problém se syntaxí.
 5. Role si průběžně střídejte.
 6. Svoje řešení otestujte na alespoň 3 seznamech. Opravte případné chyby, můžete se poradit s AI.
 
@@ -42,7 +42,7 @@ Postupujte podle následujících instrukcí:
 
 ---
 
-# Reflexe
+## Reflexe
 
 !!! example "Na konci aktivity se zamyslete nad otázkami:"
     - Jak dobře se nám podařila práce bez AI? Dokázali jsme sami program rozdělit do funkcí?

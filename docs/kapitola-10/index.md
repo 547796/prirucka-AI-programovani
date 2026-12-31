@@ -24,7 +24,7 @@ Zde najdete orientační přehled zdrojů, ze kterých příručka vychází. Po
 
 - Nathaniel, J., Oyelere, S. S., Suhonen, J., & Tedre, M. (2026). An experimental study of structured generative AI integration to mitigate pedagogical, cognitive, and ethical barriers in programming education. Frontiers in Computer Science, 8. https://doi.org/10.3389/fcomp.2026.1789829
 
-- Perspectives, A. P. (2025, srpen 5). AI tutors should not approximate human tutors. https://www.aipolicyperspectives.com/p/ai-tutors-should-not-approximate
+- AI Policy Perspectives, (2025, 5. srpna). AI tutors should not approximate human tutors. https://www.aipolicyperspectives.com/p/ai-tutors-should-not-approximate
 
 - Ta, N. B. D., Nguyen, H. G. P., & Swapna, G. (b.r.). Automatic generation of introductory programming exercises with large language models.
 
@@ -43,4 +43,5 @@ Zde najdete orientační přehled zdrojů, ze kterých příručka vychází. Po
 ## Autor
 
 > **Michal Černý**, student oborů Matematika se zaměřením na vzdělávání (Přírodovědecká fakulta) a Informatika ve vzdělávání (Fakulta informatiky) na Masarykově univerzitě.
+
 *Příručka vznikla jako součást bakalářské práce. Poslední aktualizace: 2026.*

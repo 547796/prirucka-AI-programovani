@@ -1,11 +1,11 @@
 # Aktivita: AI jako tutor
 
-**Časový odhad:** 25-35 minut
+**Časový odhad:** 25–35 minut
 
 ---
 
 ## Cíl aktivity
-Praktické seznámení s použitím AI jako tutora ve výuce programování. Žáci si vyzkouší analyzovat kód a upravit jej. Aktivita předpokládá, že jste žáky seznámili s *[Pedagogickým promptováním](../kapitola-02/index.md)*, můžete využít i šablonu, která se nachází na konci odkazované kapitoly. Programovací úloha je zaměřena na hledání duplicit v seznamu, avšak lze použít jakoukoli jinou úlohu podle potřeby učitele.
+Praktické seznámení s použitím AI jako tutora ve výuce programování. Žáci si vyzkouší analyzovat kód a upravit jej. Aktivita předpokládá, že jste žáky seznámili s *[pedagogickým promptováním](../kapitola-02/index.md)*. Můžete využít i šablonu, která se nachází v odkazované kapitole (část 2.4). Programovací úloha je zaměřena na hledání duplicit v seznamu, avšak lze použít jakoukoli jinou úlohu podle potřeby učitele.
 
 Kód v Pythonu byl vygenerován pomocí AI.
 
@@ -14,10 +14,10 @@ Kód v Pythonu byl vygenerován pomocí AI.
 ## Zadání
 Vysvětlete, co zadaný program dělá. Předpokládejte, že na vstupu je seznam celých čísel. Postupujte podle následujících instrukcí:
 
-- sami kód analyzujte, odhadněte co dělá (můžete si kód spustit),
+- sami kód analyzujte, odhadněte, co dělá (můžete si kód spustit),
 - po vlastní analýze svůj návrh konzultujte s AI. Pokud si nejste jisti, co program dělá, nechte se od AI navést pomocí naváděcích otázek (zakažte AI vám poskytnout přímé řešení),
-- stručně učiteli popište co program dělá (podle pokynů učitele zapište jako text, nebo konzultujte ústně),
-- přepište kód do lépe čitelné podoby, zaměřte se na názvy proměnných, strukturu programu a srozumitelnost jeho logiky. Nejdříve zkuste sami, pokud si nebudete jisti, nebo si chcete výsledek zkontrolovat, poraďte se s AI (zakažte AI vám poskytnout přímé řešení),
+- stručně učiteli popište, co program dělá (podle pokynů učitele zapište jako text, nebo konzultujte ústně),
+- přepište kód do lépe čitelné podoby, zaměřte se na názvy proměnných, strukturu programu a srozumitelnost jeho logiky. Nejdříve to zkuste sami. Pokud si nebudete jisti, nebo si budete chtít výsledek zkontrolovat, poraďte se s AI (zakažte AI vám poskytnout přímé řešení),
 - výsledný kód odevzdejte učiteli.
 
 ```python title="kod.py"
@@ -47,12 +47,11 @@ print(vysledek)
         dosud_videne = []
 
         for cislo in seznam:
-            textova_podoba = str(cislo)
 
-            if textova_podoba in dosud_videne:
+            if cislo in dosud_videne:
                 return True
 
-            dosud_videne.append(textova_podoba)
+            dosud_videne.append(cislo)
 
         return False
 
@@ -64,7 +63,7 @@ print(vysledek)
 
 ---
 
-# Reflexe
+## Reflexe
 
 !!! example "Na konci aktivity se zamyslete nad otázkami:"
     - Proč je potřeba kód přepsat do lépe čitelné podoby?

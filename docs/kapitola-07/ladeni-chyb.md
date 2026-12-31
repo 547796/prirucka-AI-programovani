@@ -1,6 +1,6 @@
 # Aktivita: Debugování kódu s AI
 
-**Časový odhad:** 15-30 minut (podle znalostí studentů)
+**Časový odhad:** 15–30 minut (podle znalostí studentů)
 
 ---
 
@@ -44,7 +44,7 @@ Očekávaný výstup je [3, 7, 9, 11, 12].
 ---
 
 ??? success "Vzorové řešení"
-    Proměná swapped patří do vnějšího cyklu; v podmínce má být i nahrazeno za j+1; poslední podmínku je potřeba znegovat.
+    Proměnná swapped patří do vnějšího cyklu; v podmínce i při prohození je potřeba *i* nahradit *j+1*; poslední podmínku je potřeba znegovat.
     ```python title="bubblesort.py"
     mylist = [7, 3, 9, 12, 11]
 
@@ -65,7 +65,7 @@ Kód vychází z příkladu na stránce *[W3Schools](https://www.w3schools.com/p
 
 ---
 
-# Reflexe
+## Reflexe
 
 !!! example "Na konci aktivity se zamyslete nad otázkami:"
     - Kde vznikly chyby a jaký měly dopad na program?

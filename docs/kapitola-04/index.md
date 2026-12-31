@@ -5,14 +5,14 @@
 
 ---
 
-Kromě využití umělé inteligence při psaní kódů je možné ji využít také při jeho debugování. AI může studentovi naváděcími otázkami pomoci pochopit, proč daný program nefunguje správně, a vést ho při jeho opravě. Dále je možné nechat AI vytvořit kód a jeho debugování přenechat studentovi. Konkrétní příklad aktivity zaměřené na debugování kódu s AI naleznete *[zde](../kapitola-07/ladeni-chyb.md)*.
+Kromě využití umělé inteligence při psaní kódu je možné ji využít také při jeho debugování. AI může studentovi naváděcími otázkami pomoci pochopit, proč daný program nefunguje správně, a vést ho při jeho opravě. Dále je možné nechat AI vytvořit kód a jeho debugování přenechat studentovi. Konkrétní příklad aktivity zaměřené na debugování kódu s AI naleznete *[zde](../kapitola-07/ladeni-chyb.md)*.
 
 ---
 
 ## 4.1 Debugování kódu s pomocí AI
-Podobně jako *[AI tutor](../kapitola-03/index.md)* s využitím *[pedagogického promtování](../kapitola-02/index.md)* dokáže umělá inteligence identifikovat pravděpodobný problém v kódu, vysvětlit chybové hlášky, pomoci studentovi pochopit proč kód nefunguje, nebo ho navést k nalezení a ladění chyb. Pro účely vzdělávání není vhodné nechat AI opavit celý kód samotnou bez zapojení studenta. Řešení problému by mělo být na studentovi a AI by měla sloužit jako pomocník, se kterým se student může radit. Nestačí po studentovi požadovat pouze opravu kódu. Student by měl pochopit, kde chyba vznikla, jakým způsobem ji opravil a následně ověřit, že program funguje správně. Nejprve by si měl student sám zkusit chybu najít a vymyslet způsob, jakým ji opraví, potom se může poradit s AI.
+Podobně jako *[AI tutor](../kapitola-03/index.md)* s využitím *[pedagogického promptování](../kapitola-02/index.md)* dokáže umělá inteligence identifikovat pravděpodobný problém v kódu, vysvětlit chybové hlášky, pomoci studentovi pochopit, proč kód nefunguje, nebo ho navést k nalezení a ladění chyb. Pro účely vzdělávání není vhodné nechat AI opravit celý kód samotnou bez zapojení studenta. Řešení problému by mělo být na studentovi a AI by měla sloužit jako pomocník, se kterým se student může radit. Nestačí po studentovi požadovat pouze opravu kódu. Student by měl pochopit, kde chyba vznikla a jakým způsobem ji opravil, a následně ověřit, že program funguje správně. Nejprve by si měl student sám zkusit chybu najít a vymyslet způsob, jakým ji opraví, potom se může poradit s AI.
 
-V rámci systémového promptu (*[popsáno v kapitole 6](../kapitola-06/index.md)* ) by si studenti měli nastavit AI tak, aby při pomoci s debugováním AI zohledňovala následující otázky:
+V rámci systémového promptu (*[popsáno v kapitole 6](../kapitola-06/index.md)*) by si studenti měli nastavit AI tak, aby při pomoci s debugováním zohledňovala následující otázky:
 
 - Je problém v chybějících znalostech studenta?
 - Je aktuální kód a postup na dobré cestě?
@@ -24,7 +24,7 @@ V rámci systémového promptu (*[popsáno v kapitole 6](../kapitola-06/index.md
 
 ## 4.2 Debugování vygenerovaného kódu od AI
 
-Opravit kód, který vygenerovala AI může pro studenty kognitivně náročnější, proto by měl být tento typ úlohy zařazen do výuky jako pokročilejší úloha. Jako kód pro úlohu lze použít kód, který AI záměrně na pokyn vygenerovala s chybou, nebo kód, ve kterém AI při generování neúmyslně vytvořila chybu. Student by nejprve měl sám ověřit, jak dobře kód funguje, například jestli kód postrádá klíčovou logiku, nebo stačí pouze upravit okrajové případy. Potom začít s debugováním a případně se poradit s AI, jak je popsáno výše. Jelikož AI může nezáměrně vygenerovat chybný kód, je nutné vždy kriticky ověřit výstup AI, jak je popsáno v *[předchozí kapitole](../kapitola-03/index.md)*.
+Opravit kód, který vygenerovala AI, může pro studenty kognitivně náročnější, proto by měl být tento typ úlohy zařazen do výuky jako pokročilejší úloha. Jako kód pro úlohu lze použít kód, který AI záměrně na pokyn vygenerovala s chybou, nebo kód, ve kterém AI při generování neúmyslně vytvořila chybu. Student by nejprve měl sám ověřit, jak dobře kód funguje, například jestli kód postrádá klíčovou logiku, nebo stačí pouze upravit okrajové případy. Potom by měl začít s debugováním a případně se poradit s AI, jak je popsáno výše. Jelikož AI může nezáměrně vygenerovat chybný kód, je nutné vždy kriticky ověřit výstup AI, jak je popsáno v *[předchozí kapitole](../kapitola-03/index.md)*.
 
 ---
 
